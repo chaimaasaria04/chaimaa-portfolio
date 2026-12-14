@@ -43,8 +43,8 @@ window.PORTFOLIO_DATA = {
   "profile": {
     "name": {
       "fr": "CHAIMAA SARIA",
-      "en": "",
-      "ar": ""
+      "en": "CHAIMAA SARIA",
+      "ar": "شيماء سريع"
     },
     "title": {
       "fr": "Traductrice arabe, anglais et Français ",
